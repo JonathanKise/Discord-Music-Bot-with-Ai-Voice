@@ -1,0 +1,32 @@
+# Environment & secrets
+.env
+
+# Audio folders
+music/
+Queue/
+Archive/
+tts_cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+.venv/
+myenv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
